@@ -1,4 +1,4 @@
-package com.h662.board_with_bcrypt.model;
+package com.j797.board_with_bcrypt.model;
 
 import com.fasterxml.jackson.annotation.JsonManagedReference;
 import jakarta.persistence.*;

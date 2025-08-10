@@ -1,11 +1,11 @@
-package com.h662.board_with_bcrypt.service;
+package com.j797.board_with_bcrypt.service;
 
-import com.h662.board_with_bcrypt.dto.PostRequestDto;
-import com.h662.board_with_bcrypt.dto.PostResponseDto;
-import com.h662.board_with_bcrypt.dto.UserRequestDto;
-import com.h662.board_with_bcrypt.model.Post;
-import com.h662.board_with_bcrypt.model.User;
-import com.h662.board_with_bcrypt.repository.PostRepository;
+import com.j797.board_with_bcrypt.dto.PostRequestDto;
+import com.j797.board_with_bcrypt.dto.PostResponseDto;
+import com.j797.board_with_bcrypt.dto.UserRequestDto;
+import com.j797.board_with_bcrypt.model.Post;
+import com.j797.board_with_bcrypt.model.User;
+import com.j797.board_with_bcrypt.repository.PostRepository;
 import jakarta.transaction.Transactional;
 import lombok.RequiredArgsConstructor;
 import org.springframework.data.domain.Page;

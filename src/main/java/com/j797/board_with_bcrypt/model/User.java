@@ -1,4 +1,4 @@
-package com.h662.board_with_bcrypt.model;
+package com.j797.board_with_bcrypt.model;
 
 import jakarta.persistence.*;
 import lombok.AllArgsConstructor;

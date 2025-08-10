@@ -1,9 +1,9 @@
-package com.h662.board_with_bcrypt.controller;
+package com.j797.board_with_bcrypt.controller;
 
-import com.h662.board_with_bcrypt.dto.PostRequestDto;
-import com.h662.board_with_bcrypt.dto.PostResponseDto;
-import com.h662.board_with_bcrypt.dto.UserRequestDto;
-import com.h662.board_with_bcrypt.service.PostService;
+import com.j797.board_with_bcrypt.dto.PostRequestDto;
+import com.j797.board_with_bcrypt.dto.PostResponseDto;
+import com.j797.board_with_bcrypt.dto.UserRequestDto;
+import com.j797.board_with_bcrypt.service.PostService;
 import jakarta.validation.Valid;
 import lombok.RequiredArgsConstructor;
 import org.springframework.data.domain.PageRequest;

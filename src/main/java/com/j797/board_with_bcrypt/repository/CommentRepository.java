@@ -1,6 +1,6 @@
-package com.h662.board_with_bcrypt.repository;
+package com.j797.board_with_bcrypt.repository;
 
-import com.h662.board_with_bcrypt.model.Comment;
+import com.j797.board_with_bcrypt.model.Comment;
 import org.springframework.data.domain.Page;
 import org.springframework.data.domain.Pageable;
 import org.springframework.data.jpa.repository.JpaRepository;

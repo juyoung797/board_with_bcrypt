@@ -1,7 +1,7 @@
-package com.h662.board_with_bcrypt.controller;
+package com.j797.board_with_bcrypt.controller;
 
-import com.h662.board_with_bcrypt.dto.*;
-import com.h662.board_with_bcrypt.service.CommentService;
+import com.j797.board_with_bcrypt.dto.*;
+import com.j797.board_with_bcrypt.service.CommentService;
 import jakarta.validation.Valid;
 import lombok.RequiredArgsConstructor;
 import org.springframework.web.bind.annotation.*;

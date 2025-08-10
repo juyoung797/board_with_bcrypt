@@ -1,8 +1,6 @@
-package com.h662.board_with_bcrypt.dto;
+package com.j797.board_with_bcrypt.dto;
 
-import com.h662.board_with_bcrypt.model.User;
-import jakarta.validation.constraints.NotBlank;
-import jakarta.validation.constraints.NotNull;
+import com.j797.board_with_bcrypt.model.User;
 import lombok.AllArgsConstructor;
 import lombok.Getter;
 import lombok.NoArgsConstructor;

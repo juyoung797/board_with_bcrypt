@@ -1,9 +1,9 @@
-package com.h662.board_with_bcrypt.service;
+package com.j797.board_with_bcrypt.service;
 
-import com.h662.board_with_bcrypt.dto.UserRequestDto;
-import com.h662.board_with_bcrypt.dto.UserResponseDto;
-import com.h662.board_with_bcrypt.model.User;
-import com.h662.board_with_bcrypt.repository.UserRepository;
+import com.j797.board_with_bcrypt.dto.UserRequestDto;
+import com.j797.board_with_bcrypt.dto.UserResponseDto;
+import com.j797.board_with_bcrypt.model.User;
+import com.j797.board_with_bcrypt.repository.UserRepository;
 import jakarta.transaction.Transactional;
 import lombok.RequiredArgsConstructor;
 import org.springframework.stereotype.Service;

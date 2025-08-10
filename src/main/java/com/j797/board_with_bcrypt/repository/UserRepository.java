@@ -1,6 +1,6 @@
-package com.h662.board_with_bcrypt.repository;
+package com.j797.board_with_bcrypt.repository;
 
-import com.h662.board_with_bcrypt.model.User;
+import com.j797.board_with_bcrypt.model.User;
 import org.springframework.data.jpa.repository.JpaRepository;
 
 import java.util.Optional;

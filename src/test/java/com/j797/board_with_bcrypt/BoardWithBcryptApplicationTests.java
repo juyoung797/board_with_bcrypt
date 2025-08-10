@@ -1,4 +1,4 @@
-package com.h662.board_with_bcrypt;
+package com.j797.board_with_bcrypt;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
